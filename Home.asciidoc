@@ -14,4 +14,28 @@ Use the `getLastModified()` method of the `TranslinkRESTClient` class to get the
 
 = Exercise 3
 
-By default the TranslinkRESTClient  will include all of the stops at SFU Burnaby.  This set of stops is returned by the `defaultStops()` method.  
+By default the TranslinkRESTClient  will include all of the stops at SFU Burnaby.  This set of stops is returned by the `defaultStops()` method.  For this exercise, create a form that includes a checklist of all "registered" stops.  A box is checked if and only if the corresponding "stop" is in the set of "default stops".
+
+== Helpful definitions:
+
+. `defaultStops()` returns the set of stops that are queried by the `findNextBuses()` method.   I.e. it is the set of stops that we are currently observing.  This will be a subset of `registeredStops()`.
+. `registeredStops()` returns the set of all stops that we have loaded.... they may not be "active".  This is the set from which the checklist will be built.
+
+When you have built your checklist, add action listeners to your checkboxes to add/remove stops from the default set.  Use the `addStopToDefaults()` and `removeStopFromDefaults()` methods for this purpose.
+
+== Linking your Form
+
+Add an "Edit" button to the top bar of your Bus widget.  Clicking on this button should show the checklist you created earlier in this exercise.
+
+Set the back command on your checklist form to return to the bus widget form.
+
+= Exercise 4
+
+Style your app to look more like SFU's app.  E.g.
+
+. Status bar (aka "TitleArea") should be red.
+. Form background should be white or a soft gray.
+. Top bar of your Bus widget should be red.
+. Bus widget should have a white background.
+
+
