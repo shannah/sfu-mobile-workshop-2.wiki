@@ -1,0 +1,17 @@
+= Exercise 1
+
+Create a component that displays a list of the next scheduled buses to arrive.  Try to format the layout of the component to resemble the one in the new official SFU app's "Buses" widget:
+
+image::https://cloud.githubusercontent.com/assets/2677562/10103365/56a8348e-6358-11e5-9a9d-6be5a1bea0cc.png[]
+
+You can use the `findNextBuses()` method of the provided `TranslinkRESTClient` class in order to retrieve the buses.
+
+= Exercise 2
+
+Add  `UITimer` that refreshes the list of buses whenever the TranslinkRESTClient is modified - or every 30 seconds whichever is sooner.  You can set the timer to run with a high frequency (e.g. every second), but only perform the refresh if one is required (i.e. 30 seconds has elapsed since last refresh, or the rest client has been modified.
+
+Use the `getLastModified()` method of the `TranslinkRESTClient` class to get the last modified time of the REST client.
+
+= Exercise 3
+
+By default the TranslinkRESTClient  will include all of the stops at SFU Burnaby.  This set of stops is returned by the `defaultStops()` method.  
