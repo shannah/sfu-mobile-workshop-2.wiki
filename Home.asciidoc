@@ -1,3 +1,7 @@
+= Resources
+
+. https://github.com/shannah/sfu-mobile-workshop-2/blob/master/SFUTranslinkApp/src/com/codename1/sfutranslink/TranslinkRESTClient.java[TranslinkRESTClient.java] - A java wrapper around the https://developer.translink.ca/[Translink REST API].
+
 = Exercise 1
 
 Create a component that displays a list of the next scheduled buses to arrive.  Try to format the layout of the component to resemble the one in the new official SFU app's "Buses" widget:
